@@ -13,7 +13,7 @@ For this, three steps need to be followed to prepare containerirzed intelqs simu
 
 Important: If user is not `root`, add `sudo` before each bash and docker command.  
 In the code snippet below, the first command will build the docker image for Intel-QS
-The default namne is qhipster, but one can choose other names too.
+The default name is qhipster, but one can choose other names too.
 In the latter case, replace the chosen name in all other commands as well. 
 The second command will create the container while mapping 8080 port to the localhost. 
 The third command will enable conda env, execute cmake and make command, and launch Jupyter
@@ -43,7 +43,7 @@ For example, if you use MobaxTerm tool, launch a session and type following comm
 
 #### Launch Jupyter notebook
 
-Now, paste the copied token (which we copied from 'Create Container' section) in your preffered web browser 
+Now, paste the copied token (which we copied from 'Create Container' section) in your preferred web browser 
 (most importantly, please clear your browser cache before pasting the token). Once you are seeing all 
 folders and files in browser, follow below section to begin.
 

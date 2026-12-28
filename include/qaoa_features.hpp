@@ -14,7 +14,7 @@ namespace qaoa {
 // 2^num_qubits. This function initializes such vector to represent the diagonal of
 // a classical Hamiltonian. Specifically, the cost function is that of the MaxCut problem
 // based on the graph instance passed in input via its adjacency matrix.
-// The graph has undirected edges of uniform weigth.
+// The graph has undirected edges of uniform weight.
 //
 // It returns the max number of edges that can be cut.
 /////////////////////////////////////////////////////////////////////////////////////////

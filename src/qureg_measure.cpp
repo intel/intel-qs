@@ -84,10 +84,10 @@ bool QubitRegister<Type>::IsClassicalBit(unsigned qubit, BaseType tolerance) con
 /////////////////////////////////////////////////////////////////////////////////////////
 /// @brief Collapse the wavefunction as if qubit was measured in the computational basis.
 /// @param qubit the index of the involved qubit
-/// @param value boolean corresponing to: 'false'=|0> and 'true'=|1>
+/// @param value boolean corresponding to: 'false'=|0> and 'true'=|1>
 ///
 /// Depending on the measurement outcome, provided here through the boolean value
-/// 'false'=|0> and 'true'=|1>, half of the amplitudes are resetted to zero.
+/// 'false'=|0> and 'true'=|1>, half of the amplitudes are reset to zero.
 /// Notice that the state normalization is not preserved.
 template <class Type>
 void QubitRegister<Type>::CollapseQubit(unsigned qubit, bool value)

@@ -31,7 +31,7 @@ namespace iqs {
 
 /// @brief A small matrix with dimensions fixed at compile time
 ///
-/// The matrix is stored intenally as a two-dimensional C array, and thus in row-major
+/// The matrix is stored internally as a two-dimensional C array, and thus in row-major
 /// ordering.
 
 /////////////////////////////////////////////////////////////////////////////////////////
@@ -48,7 +48,7 @@ class TinyMatrix
   using const_pointer = ValueType const*;
   /// A reference to elements of the matrix.
   using reference = ValueType&;
-  /// An integral type large enought to store the size of the matrix.
+  /// An integral type large enough to store the size of the matrix.
   using size_type = unsigned;
 
   /// The type for a row of the matrix.

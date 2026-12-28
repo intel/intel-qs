@@ -83,7 +83,7 @@ TEST_F(TwoQubitRegisterTest, InitializeRandomly)
   iqs::RandomNumberGenerator<double> rnd_generator;
   rnd_generator.SetSeedStreamPtrs(rng_seed);
   psi_0.SetRngPtr(&rnd_generator);
-  // Initilize state randomly. Same streams but consecutive numbers.
+  // Initialize state randomly. Same streams but consecutive numbers.
   psi_0.Initialize("rand",1);
   ASSERT_DOUBLE_EQ( psi_0.ComputeNorm(), 1. );
   //
@@ -137,7 +137,7 @@ TEST_F(TwoQubitRegisterTest, InitializeRandomlyButSame)
   psi.Initialize("rand",num_states);
   // |psi> = |rand>
 
-  // Initilize the copy: |copy> = |psi>
+  // Initialize the copy: |copy> = |psi>
   iqs::QubitRegister<ComplexDP> psi_copy (psi);
   ASSERT_DOUBLE_EQ(psi_copy.MaxAbsDiff(psi), 0 );
   ASSERT_DOUBLE_EQ(psi_copy.MaxL2NormDiff(psi), 0 );

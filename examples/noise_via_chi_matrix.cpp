@@ -161,7 +161,7 @@ int main(int argc, char **argv)
   // Computation of the overlap between the ideal state and those exposed to noise:
   if (my_rank == 0) 
       std::cout << "---- summary of simulation: \n"
-                << "Number of states in the ensamble = " << num_ensemble_states << "\n"
+                << "Number of states in the ensemble = " << num_ensemble_states << "\n"
                 << "(divided in " << num_pool_states << " parallel states)\n"
                 << "Overlap-squared between ideal and noisy states = "
                 << overlap_squared_noisy << "\n"

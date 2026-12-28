@@ -40,7 +40,7 @@
 
 namespace iqs {
 
-/// @brief A small squared matrix with dimenstion fixed at compile time.
+/// @brief A small squared matrix with dimension fixed at compile time.
 /// Stored as a 2d vector in row-major ordering.
 
 /////////////////////////////////////////////////////////////////////////////////////////
@@ -54,7 +54,7 @@ class ChiMatrix : public TinyMatrix<ValueType, M, M, align>
   /// The base type of elements stored in the matrix.
   typedef typename extract_value_type<ValueType>::value_type BaseType;
   using base_type = BaseType;
-  /// An integral type large enought to store the size of the matrix.
+  /// An integral type large enough to store the size of the matrix.
   using size_type = unsigned;
 
   /// The type for a row of the matrix.

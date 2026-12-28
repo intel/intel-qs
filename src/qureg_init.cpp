@@ -40,7 +40,7 @@ QubitRegister<Type>::QubitRegister()
 
   if (nprocs > 1) {
     fprintf(stderr,
-            "nprocs > 1: seperate tmp storage from state vector, or some routines won't work\n");
+            "nprocs > 1: separate tmp storage from state vector, or some routines won't work\n");
     assert(0);
   }
   timer = nullptr;

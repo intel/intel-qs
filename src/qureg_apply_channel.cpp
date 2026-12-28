@@ -40,7 +40,7 @@ void QubitRegister<Type>::ApplyChannel(const unsigned qubit, CM4x4<Type> & chi)
   // If the eigen-value was negative, change overall sign of the channels:
   if (std::real(chi.GetEigenValue(k))<0)
       this->overall_sign_of_channels *= -1;
-  // Apply the coresponding 1-qubit gate.
+  // Apply the corresponding 1-qubit gate.
   QubitRegister<Type>::Apply1QubitGate(qubit, matrix);
 
   //FIXME: delete
@@ -101,7 +101,7 @@ void QubitRegister<Type>::ApplyChannel(const unsigned qubit1, const unsigned qub
   matrix(2, 1) = std::conj( matrix(1, 2) );
 
 
-  // Apply the coresponding 2-qubit gate.
+  // Apply the corresponding 2-qubit gate.
   QubitRegister<Type>::Apply2QubitGate(qubit1, qubit2, matrix);
 }
 

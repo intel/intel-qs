@@ -46,7 +46,7 @@ TEST_F(UtilityMethodsTest, DifferenceOfTwoStates)
   ASSERT_DOUBLE_EQ(psi_b.MaxAbsDiff(psi_a), 1. );
   // The max L2-norm difference can be up to 4, reached for computational basis states
   // that differ by a (-1) global phase.
-  // Othogonal computational basis states have max L-2 norm of 2.
+  // Orthogonal computational basis states have max L-2 norm of 2.
   // These considerations are correct when StateSize=1, otherwise one has to correct
   // for the 'max' among all state ranks.
   if ( psi_b.LocalSize() > index )

@@ -105,7 +105,7 @@ TEST_F(QaoaFeaturestest, qaoa_weighted_maxcut)
   //   |     |
   //   5--4--3
   //
-  // where the verical edges have weight 1.4
+  // where the vertical edges have weight 1.4
   std::vector<double> adjacency = {0  , 1  , 0  , 0  , 0  , 1.4,
                                    1  , 0  , 1  , 0  , 0  , 0  ,
                                    0  , 1  , 0  , 1.4, 0  , 0  ,

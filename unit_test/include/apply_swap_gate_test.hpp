@@ -69,7 +69,7 @@ TEST_F(ApplySwapGateTest, Explicit3QubitExample)
   if (iqs::mpi::Environment::GetStateSize() > 4)
       GTEST_SKIP();
 
-  // Print explit state to screen?
+  // Print explicit state to screen?
   bool print_state = false;
 
   unsigned num_qubits = 3;

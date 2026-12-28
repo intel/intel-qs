@@ -9,7 +9,7 @@
 // To distinguish between program qubits (used in the algorithm) and data qubits
 // (used in the representation of the quantum state), we use the term:
 // - 'position' to refer to data qubits
-// - 'qubit' ro refer to program qubits
+// - 'qubit' to refer to program qubits
 /////////////////////////////////////////////////////////////////////////////////////////
 
 namespace iqs {

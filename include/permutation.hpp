@@ -91,7 +91,7 @@ class Permutation
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
-/// Return a desription of the direct map as a string with space-separated entries.
+/// Return a description of the direct map as a string with space-separated entries.
   std::string GetMapStr()
   {
     std::string s;
@@ -100,7 +100,7 @@ class Permutation
     return s;
   }
 
-/// Return a desription of the inverse map as a string with space-separated entries.
+/// Return a description of the inverse map as a string with space-separated entries.
   std::string GetImapStr()
   {
     std::string s;
