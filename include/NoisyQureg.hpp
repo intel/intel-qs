@@ -92,7 +92,7 @@ class NoisyQureg : public QubitRegister<Type>
     void AddNoiseOneQubitGate(unsigned const);
     void AddNoiseTwoQubitGate(unsigned const, unsigned const);
     void NoiseGate(unsigned const);
-    // Old funcation that can be deleted and should NOT be used:
+    // Old function that can be deleted and should NOT be used:
     void NoiseGate_OLD(unsigned const);
 
     // Perform gates
@@ -141,7 +141,7 @@ void NoisyQureg<Type>::ResetTimeForAllQubits()
 /// This is useful, for example, at the end of a circuit before measuring the
 /// quantities of interest: One has to apply the noise corresponding to the idle
 /// evolution between the last logical gate and the final time.
-/// The time from last logical gate is then resetted to zero for every qubit.
+/// The time from last logical gate is then reset to zero for every qubit.
 template <class Type>
 void NoisyQureg<Type>::ApplyNoiseGatesOnAllQubits()
 {
@@ -430,7 +430,7 @@ void NoisyQureg<Type>::NoiseGate_OLD(unsigned const qubit )
   if (false) std::cout << " angle of rotation (alternative formula) = " << std::asin( norm_u/2. ) << "\n";
 
 
-  // Costruct the 1/2-spin matrix corresponding to the axis above
+  // Construct the 1/2-spin matrix corresponding to the axis above
   //    sigma_axis
   // and use it to implement the single-qubit rotation :
   //    rot = exp( i * angle * sigma_axis )

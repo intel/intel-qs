@@ -46,7 +46,7 @@ namespace mpi {
 class Environment
 {
   public:
-  /// Intialize the MPI Environment.
+  /// Initialize the MPI Environment.
   ///
   /// It receives the same argc and argv arguments passed to the main function.
   /// If MPI is present, but has not been initialized, then MPI_Init will be called.
@@ -56,7 +56,7 @@ class Environment
 
   /// Finalize the MPI Environment
   ///
-  /// If MPI is present and has been initizlized in the constructor then
+  /// If MPI is present and has been initialized in the constructor then
   /// MPI_Finalize will be called here.
 
   ~Environment();
@@ -77,7 +77,7 @@ class Environment
   ///
   /// The PoolRank may not corresponds to that from MPI_COMM_WORLD due to dummy ranks.
   /// The rank is 0 if MPI is not present.
-  /// @pre If MPI is present, this can only be called after intializing MPI.
+  /// @pre If MPI is present, this can only be called after initializing MPI.
   static int GetPoolRank();
   static int GetStateRank();
   static int GetRank() {return GetStateRank();}
@@ -86,7 +86,7 @@ class Environment
   ///
   /// The PoolSize may not corresponds to that from MPI_COMM_WORLD due to dummy ranks.
   /// The number of processes is 1 if MPI is not present.
-  /// @pre If MPI is present, this can only be called after intializing MPI.
+  /// @pre If MPI is present, this can only be called after initializing MPI.
   static int GetPoolSize();
   static int GetStateSize();
   static int GetSize() {return GetStateSize();}

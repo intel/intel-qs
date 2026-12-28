@@ -120,7 +120,7 @@ if(IqsMPI)
             message(FATAL_ERROR "No MPI-compatible compiler has been found.")
     endif()
 
-    # IntelQS pre-processor defintion indicating use of MPI.
+    # IntelQS pre-processor definition indicating use of MPI.
     add_compile_definitions(INTELQS_HAS_MPI)
 
 else()

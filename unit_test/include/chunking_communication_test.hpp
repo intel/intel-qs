@@ -177,7 +177,7 @@ TEST_F(ChunkingCommunicationTest, InitializeRandomlyButSame)
   psi.Initialize("rand",num_states);
   // |psi> = |rand>
 
-  // Initilize the copy: |copy> = |psi>
+  // Initialize the copy: |copy> = |psi>
   iqs::QubitRegister<ComplexDP> psi_copy (psi);
   ASSERT_DOUBLE_EQ(psi_copy.MaxAbsDiff(psi), 0 );
   ASSERT_DOUBLE_EQ(psi_copy.MaxL2NormDiff(psi), 0 );

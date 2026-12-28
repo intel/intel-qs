@@ -14,7 +14,7 @@ namespace iqs {
 // To distinguish between program qubits (used in the algorithm) and data qubits
 // (used in the representation of the quantum state), we use the term:
 // - 'position' to refer to data qubits
-// - 'qubit' ro refer to program qubits
+// - 'qubit' to refer to program qubits
 /////////////////////////////////////////////////////////////////////////////////////////
 
 /// @brief Arbitrary controlled two-qubit gate.
@@ -508,7 +508,7 @@ void QubitRegister<Type>::ApplyCRotationZ(unsigned const control, unsigned const
 
 
 /////////////////////////////////////////////////////////////////////////////////////////
-/// @brief Cotrolled X Pauli operator.
+/// @brief Controlled X Pauli operator.
 /// @param control index of the control qubit
 /// @param qubit index of the target qubit
 ///
@@ -527,7 +527,7 @@ void QubitRegister<Type>::ApplyCPauliX(unsigned const control, unsigned const qu
 
 
 /////////////////////////////////////////////////////////////////////////////////////////
-/// @brief Cotrolled Y Pauli operator.
+/// @brief Controlled Y Pauli operator.
 /// @param control index of the control qubit
 /// @param qubit index of the target qubit
 ///
@@ -546,7 +546,7 @@ void QubitRegister<Type>::ApplyCPauliY(unsigned const control, unsigned const qu
 
 
 /////////////////////////////////////////////////////////////////////////////////////////
-/// @brief Cotrolled X Pauli operator.
+/// @brief Controlled X Pauli operator.
 /// @param control index of the control qubit
 /// @param qubit index of the target qubit
 ///
@@ -565,7 +565,7 @@ void QubitRegister<Type>::ApplyCPauliZ(unsigned const control, unsigned const qu
 
 
 /////////////////////////////////////////////////////////////////////////////////////////
-/// @brief Cotrolled square root of the Z Pauli operator.
+/// @brief Controlled square root of the Z Pauli operator.
 /// @param control index of the control qubit
 /// @param qubit index of the target qubit
 ///
@@ -584,7 +584,7 @@ void QubitRegister<Type>::ApplyCPauliSqrtZ(unsigned const control, unsigned cons
 
 
 /////////////////////////////////////////////////////////////////////////////////////////
-/// @brief Cotrolled hadamard gate.
+/// @brief Controlled hadamard gate.
 /// @param control index of the control qubit
 /// @param qubit index of the target qubit
 ///

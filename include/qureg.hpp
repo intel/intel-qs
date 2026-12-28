@@ -81,7 +81,7 @@ namespace iqs {
 // To distinguish between program qubits (used in the algorithm) and data qubits
 // (used in the representation of the quantum state), we use the term:
 // - 'position' to refer to data qubits
-// - 'qubit' ro refer to program qubits
+// - 'qubit' to refer to program qubits
 /////////////////////////////////////////////////////////////////////////////////////////
 
 /// @class QubitRegister
@@ -225,7 +225,7 @@ class QubitRegister
                        // Passed internally by the gate functions.
                        BaseType angle=0);
 
-  // constrolled gates
+  // controlled gates
   bool ApplyControlled1QubitGate_helper(unsigned control_qubit, unsigned target_qubit,
                                         TM2x2<Type> const&m,
                                         std::size_t sind, std::size_t eind,

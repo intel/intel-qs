@@ -7,7 +7,7 @@
  * proportion of execution time spent on the part that can be parallelized, and
  * N is the number of processors.
  *
- * The strong sclaing assumes that the problem size does not scale with the
+ * The strong scaling assumes that the problem size does not scale with the
  * computational resources. This is not always the case.
  *
  * WEAK SCALING:

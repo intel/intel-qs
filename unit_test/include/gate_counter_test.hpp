@@ -49,7 +49,7 @@ class GateCounterTest : public ::testing::Test
 TEST_F(GateCounterTest, OnlyOneQubitGates)
 {
   iqs::QubitRegister<ComplexDP> psi (num_qubits_,"base",0);
-  // Initilize state randomly.
+  // Initialize state randomly.
   std::size_t rng_seed = 977;
   iqs::RandomNumberGenerator<double> rnd_generator;
   rnd_generator.SetSeedStreamPtrs(rng_seed);

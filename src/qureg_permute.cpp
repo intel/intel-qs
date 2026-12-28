@@ -63,7 +63,7 @@ void QubitRegister<Type>::PermuteLocalQubits(std::vector<std::size_t> new_map, s
   Permutation new_qubit_permutation(new_map, style_of_map);
   std::vector<std::size_t> & new_inverse_map = new_qubit_permutation.imap;
 
-  // Verify that new map mantains the current distinction between local and global qubits.
+  // Verify that new map maintains the current distinction between local and global qubits.
   // and that only the local qubits are (eventually) updated.
   std::vector<std::size_t> & old_inverse_map = qubit_permutation->imap;
   std::size_t M = this->num_qubits - iqs::ilog2(iqs::mpi::Environment::GetStateSize());
@@ -117,7 +117,7 @@ void QubitRegister<Type>::PermuteGlobalQubits(std::vector<std::size_t> new_map, 
   std::vector<std::size_t> new_direct_map = new_qubit_permutation.map;
   std::vector<std::size_t> new_inverse_map = new_qubit_permutation.imap;
 
-  // Verify that new map mantains the current distinction between local and global qubits
+  // Verify that new map maintains the current distinction between local and global qubits
   // and that only the global qubits are (eventually) updated.
   std::vector<std::size_t> old_direct_map = qubit_permutation->map;
   std::vector<std::size_t> old_inverse_map = qubit_permutation->imap;

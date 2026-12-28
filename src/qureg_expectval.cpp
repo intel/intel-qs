@@ -214,7 +214,7 @@ QubitRegister<Type>::ExpectationValue(std::vector<unsigned> &qubits,
 
 
 /////////////////////////////////////////////////////////////////////////////////////////
-// The specialized funcitons are only wraps around the general case.
+// The specialized functions are only wraps around the general case.
 // Introduced for user's convenience.
 /////////////////////////////////////////////////////////////////////////////////////////
 

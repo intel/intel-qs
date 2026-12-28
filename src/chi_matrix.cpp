@@ -50,7 +50,7 @@
 
 namespace iqs {
 
-/// @brief A small squared matrix with dimenstion fixed at compile time.
+/// @brief A small squared matrix with dimension fixed at compile time.
 /// Stored as a 2d vector in row-major ordering.
 
 /////////////////////////////////////////////////////////////////////////////////////////
